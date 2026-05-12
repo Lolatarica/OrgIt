@@ -1,0 +1,173 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  background: var(--surface);
+  z-index: 1;
+}
+
+.header-title {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--text);
+}
+.header-title h2 { font-size: 1rem; font-weight: 700; }
+
+.form {
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* ── Sections ── */
+.section { display: flex; flex-direction: column; gap: 0.75rem; }
+
+.section-title {
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--text-2);
+}
+
+.section-desc {
+  font-size: 0.82rem;
+  color: var(--text-2);
+  margin-top: -0.4rem;
+}
+
+/* ── Nota rows ── */
+.notas-lista { display: flex; flex-direction: column; gap: 0.6rem; }
+
+.nota-row {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  background: var(--bg);
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  padding: 0.55rem 0.75rem;
+  flex-wrap: wrap;
+}
+
+.nota-input {
+  width: 110px;
+  flex-shrink: 0;
+  padding: 0.35rem 0.6rem;
+  border: 1.5px solid var(--border);
+  border-radius: 7px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text);
+  background: var(--surface);
+  font-family: inherit;
+  transition: border-color 0.15s;
+}
+.nota-input:focus { outline: none; border-color: var(--cursando-mid); }
+
+/* ── Tipo radio buttons as pill group ── */
+.tipo-group { display: flex; gap: 0.35rem; flex-wrap: wrap; }
+
+.tipo-btn {
+  display: flex;
+  align-items: center;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  border: 1.5px solid var(--border);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text-2);
+  cursor: pointer;
+  background: var(--surface);
+  transition: all 0.15s;
+  user-select: none;
+}
+.tipo-btn input { display: none; }
+.tipo-btn:hover { border-color: var(--cursando-mid); color: var(--cursando-dark); }
+
+.tipo-btn--active { border-color: var(--cursando-mid); background: var(--cursando-light); color: var(--cursando-dark); }
+
+/* ── Aprobación ── */
+.aprobacion-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 0.75rem;
+}
+
+.aprobacion-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  background: var(--bg);
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  padding: 0.75rem;
+}
+
+.aprobacion-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--text-2);
+}
+
+.input-row { display: flex; align-items: center; gap: 0.4rem; }
+
+.num-input {
+  width: 70px;
+  padding: 0.4rem 0.6rem;
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text);
+  background: var(--surface);
+  font-family: inherit;
+  text-align: center;
+  transition: border-color 0.15s;
+}
+.num-input:focus { outline: none; border-color: var(--cursando-mid); }
+
+.input-suffix { font-size: 0.85rem; color: var(--text-2); font-weight: 600; }
+
+/* ── Acciones ── */
+.acciones {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 0.25rem;
+  border-top: 1px solid var(--border);
+}
+
+.btn-reset {
+  background: none;
+  border: none;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text-2);
+  cursor: pointer;
+  font-family: inherit;
+  padding: 0.4rem 0.75rem;
+  border-radius: 8px;
+  transition: background 0.15s, color 0.15s;
+}
+.btn-reset:hover { background: var(--bg); color: var(--text); }
+
+.btn-guardar {
+  padding: 0.55rem 1.4rem;
+  background: var(--cursando-mid);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: inherit;
+  transition: opacity 0.15s;
+}
+.btn-guardar:hover { opacity: 0.88; }

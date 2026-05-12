@@ -1,0 +1,125 @@
+.detalle-modal { max-width: 480px; }
+
+.detalle-header {
+  padding: 1.25rem 1.25rem 1.5rem;
+  color: white;
+}
+.detalle-header-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+.detalle-estado-badge {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  color: white;
+}
+.detalle-titulo {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: white;
+  font-family: 'Poppins', sans-serif;
+}
+
+.detalle-body {
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.detalle-info-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+}
+.detalle-info-item {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.3rem;
+  background: var(--bg);
+  border-radius: 8px;
+  padding: 0.65rem 0.75rem;
+}
+.detalle-info-label {
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-2);
+  font-family: 'Poppins', sans-serif;
+}
+.detalle-info-valor {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--text);
+}
+
+.detalle-notas-section {
+  border-radius: 10px;
+  padding: 1rem;
+}
+.detalle-notas-titulo {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.75rem;
+  font-family: 'Poppins', sans-serif;
+}
+.detalle-notas-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.5rem;
+}
+.detalle-nota-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.2rem;
+  background: rgba(255,255,255,0.6);
+  border-radius: 8px;
+  padding: 0.5rem 0.25rem;
+}
+.detalle-nota-label {
+  font-size: 0.65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--text-2);
+  font-family: 'Poppins', sans-serif;
+}
+.detalle-nota-valor {
+  font-size: 1.1rem;
+  font-weight: 800;
+}
+.detalle-nota-promedio { grid-column: span 1; }
+
+.detalle-acciones {
+  display: flex;
+  gap: 0.75rem;
+}
+.detalle-btn {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.75rem;
+  border-radius: 10px;
+  border: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  font-family: 'Poppins', sans-serif;
+  cursor: pointer;
+  transition: filter 0.15s;
+}
+.detalle-btn:hover { filter: brightness(0.92); }
+.detalle-btn--editar   { background: var(--cursando-light); color: var(--cursando-dark); }
+.detalle-btn--eliminar { background: #fee2e2; color: #991b1b; }
+
+:global(.dark) .detalle-btn--editar { color: white; font-weight: 700; }
+:global(.dark) .detalle-nota-label  { color: #1e293b; }

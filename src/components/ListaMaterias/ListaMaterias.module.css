@@ -1,0 +1,73 @@
+.main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 6rem;
+}
+
+.section-header {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.titulo { font-size: 1.75rem; font-weight: 800; }
+.titulo--cursando  { color: var(--cursando-dark); }
+.titulo--cursadas  { color: var(--cursadas-dark); }
+.titulo--restantes { color: var(--restantes-dark); }
+
+.contador {
+  font-size: 0.85rem;
+  color: var(--text-2);
+  font-weight: 500;
+  font-family: 'Poppins', sans-serif;
+}
+
+.btn-seleccionar {
+  margin-left: auto;
+  background: none;
+  border: none;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text-2);
+  cursor: pointer;
+  font-family: 'Poppins', sans-serif;
+  padding: 0.2rem 0.5rem;
+  border-radius: 6px;
+  transition: background 0.15s, color 0.15s;
+}
+.btn-seleccionar:hover { background: var(--bg); color: var(--text); }
+
+.seleccion-info {
+  margin-left: auto;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text-2);
+}
+
+.grid-materias {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 3.5rem 1rem;
+  color: var(--text-2);
+}
+.empty-icon { margin-bottom: 0.75rem; color: var(--text-2); }
+.empty-btn {
+  margin-top: 1rem;
+  padding: 0.5rem 1.25rem;
+  background: var(--cursando-mid);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: 'Poppins', sans-serif;
+}

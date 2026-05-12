@@ -1,0 +1,83 @@
+.card {
+  background: var(--surface);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  display: flex;
+  overflow: hidden;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+.card:hover { transform: translateY(-2px); box-shadow: var(--shadow-lg); }
+
+.card--clickable {
+  width: 100%;
+  text-align: left;
+  cursor: pointer;
+  font-family: inherit;
+  border: none;
+  outline: none;
+  background: none;
+  padding: 0;
+}
+
+.card-accent { width: 5px; flex-shrink: 0; }
+.card-accent--cursando  { background: var(--cursando-mid); }
+.card-accent--cursadas  { background: var(--cursadas-mid); }
+.card-accent--restantes { background: var(--restantes-mid); }
+
+.card-content { flex: 1; padding: 1rem 1.25rem; }
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.4rem;
+}
+
+.card-title { font-size: 1.05rem; font-weight: 700; color: var(--text); font-family: 'Poppins', sans-serif; }
+
+.card-chevron {
+  font-size: 1.4rem;
+  color: var(--text-2);
+  line-height: 1;
+  flex-shrink: 0;
+  opacity: 0.5;
+}
+
+.card-check {
+  flex-shrink: 0;
+  color: var(--text-2);
+  display: flex;
+  align-items: center;
+}
+.card-check--on { color: var(--cursando-mid); }
+
+.card--seleccionada {
+  outline: 2px solid;
+  outline-offset: -2px;
+}
+.card--seleccionada--cursando  { outline-color: var(--cursando-mid);  background: var(--cursando-light); }
+.card--seleccionada--cursadas  { outline-color: var(--cursadas-mid);  background: var(--cursadas-light); }
+.card--seleccionada--restantes { outline-color: var(--restantes-mid); background: var(--restantes-light); }
+
+.card-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1rem;
+  margin-bottom: 0.6rem;
+}
+.info-item { font-size: 0.8rem; color: var(--text-2); }
+
+.card-notas { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+.nota-badge {
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  background: var(--bg);
+  color: var(--text-2);
+  border: 1px solid var(--border);
+}
+.nota-badge--promedio   { background: #fef9c3; color: #854d0e; border-color: #fde047; }
+.nota-badge--aprobado   { background: #dcfce7; color: #166534; border-color: #86efac; }
+.nota-badge--reprobado  { background: #fee2e2; color: #991b1b; border-color: #fca5a5; }
+.nota-badge--no-promedio { opacity: 0.6; font-style: italic; }

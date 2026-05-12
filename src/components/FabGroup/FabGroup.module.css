@@ -1,0 +1,26 @@
+.fab-group {
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  z-index: 20;
+}
+.fab {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-lg);
+  transition: transform 0.15s;
+  font-family: inherit;
+}
+.fab:hover { transform: scale(1.1); }
+.fab--primary { background: var(--cursando-mid); color: white; font-size: 2rem; line-height: 1; }
+.fab--danger  { background: #ef4444; color: white; font-size: 1.1rem; }
+.fab--theme   { background: transparent; box-shadow: none; color: var(--text-2); width: auto; height: auto; border-radius: 0; padding: 4px; }

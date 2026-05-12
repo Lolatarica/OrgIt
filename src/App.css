@@ -1,0 +1,78 @@
+/* -------------------------------------------------------------------
+   ESTILOS GENERALES � variables de tema y base de la app
+   Los estilos de cada componente est�n en su propio .module.css
+   ------------------------------------------------------------------- */
+
+/* Variables de color � f�cil de cambiar el tema desde ac� */
+:root {
+  /* Colores por estado */
+  --cursando-dark:   #1e1b4b;
+  --cursando-mid:    #6d28d9;
+  --cursando-light:  #ede9fe;
+  --cursadas-dark:   #14532d;
+  --cursadas-mid:    #16a34a;
+  --cursadas-light:  #dcfce7;
+  --restantes-dark:  #78350f;
+  --restantes-mid:   #d97706;
+  --restantes-light: #fef3c7;
+
+  /* Grises y fondo */
+  --bg:       #f8fafc;
+  --surface:  #ffffff;
+  --border:   #e2e8f0;
+  --text:     #0f172a;
+  --text-2:   #64748b;
+
+  /* Sombras y bordes */
+  --radius:     12px;
+  --shadow:     0 1px 3px rgba(0,0,0,0.08), 0 1px 2px rgba(0,0,0,0.06);
+  --shadow-lg:  0 10px 25px rgba(0,0,0,0.12);
+}
+
+/* Modo oscuro */
+.dark {
+  --bg:      #0f172a;
+  --surface: #1e293b;
+  --border:  #334155;
+  --text:    #f1f5f9;
+  --text-2:  #94a3b8;
+  --shadow:     0 1px 3px rgba(0,0,0,0.4), 0 1px 2px rgba(0,0,0,0.3);
+  --shadow-lg:  0 10px 25px rgba(0,0,0,0.5);
+  --cursando-light:  #2e1065;
+  --cursadas-light:  #052e16;
+  --restantes-light: #431407;
+}
+
+/* --- Base ----------------------------------------------------------- */
+.app {
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.corner-logo {
+  position: fixed;
+  left: 0.65rem;
+  bottom: 0.55rem;
+  width: 40px;
+  height: auto;
+  pointer-events: none;
+  user-select: none;
+  z-index: 9;
+}
+
+@media (max-width: 768px) {
+  .corner-logo {
+    width: 30px;
+    left: 0.5rem;
+    bottom: 0.45rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .corner-logo {
+    width: 24px;
+    left: 0.4rem;
+    bottom: 0.35rem;
+  }
+}

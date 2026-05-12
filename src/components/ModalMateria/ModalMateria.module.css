@@ -1,0 +1,295 @@
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.25rem;
+  position: sticky;
+  top: 0;
+}
+.modal-header--primary { background: var(--cursando-mid); color: white; }
+.modal-header--warning  { background: var(--restantes-mid); color: white; }
+.modal-header h2 { font-size: 1rem; font-weight: 600; }
+
+.form {
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 0.75rem;
+}
+.form-row--3 { grid-template-columns: repeat(3, 1fr); }
+
+.form-group { display: flex; flex-direction: column; gap: 0.3rem; }
+
+.form-group > label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--text-2);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-family: 'Poppins', sans-serif;
+}
+
+.form-group input {
+  padding: 0.6rem 0.8rem;
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  font-size: 0.95rem;
+  color: var(--text);
+  background: var(--surface);
+  transition: border-color 0.15s;
+  width: 100%;
+  font-family: inherit;
+}
+.form-group input:focus {
+  outline: none;
+  border-color: var(--cursando-mid);
+}
+
+.radio-group { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+
+.radio-label {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.4rem 1rem;
+  border-radius: 999px;
+  border: 2px solid var(--border);
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 500;
+  font-family: 'Belwe Std', serif;
+  transition: all 0.15s;
+  user-select: none;
+}
+.radio-label input { display: none; }
+
+.radio-label--cursando.radio-label--checked  { background: var(--cursando-light);  border-color: var(--cursando-mid);  color: var(--cursando-dark); }
+.radio-label--cursadas.radio-label--checked  { background: var(--cursadas-light);  border-color: var(--cursadas-mid);  color: var(--cursadas-dark); }
+.radio-label--restantes.radio-label--checked { background: var(--restantes-light); border-color: var(--restantes-mid); color: var(--restantes-dark); }
+
+:global(.dark) .radio-label--cursando.radio-label--checked,
+:global(.dark) .radio-label--cursadas.radio-label--checked,
+:global(.dark) .radio-label--restantes.radio-label--checked { color: white; font-weight: 700; }
+
+.btn-guardar {
+  background: var(--cursando-mid);
+  color: white;
+  border: none;
+  padding: 0.85rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s;
+  font-family: 'Poppins', sans-serif;
+  margin-top: 0.25rem;
+}
+.btn-guardar:hover { background: #5b21b6; }
+.btn-guardar--editar { background: var(--restantes-mid); }
+.btn-guardar--editar:hover { background: var(--restantes-dark); }
+
+/* ── Notas dinámicas ── */
+.notas-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  background: var(--bg);
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  padding: 0.75rem;
+}
+
+.notas-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.15rem;
+}
+
+.notas-titulo {
+  font-size: 0.75rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-2);
+  font-family: 'Poppins', sans-serif;
+}
+
+.btn-add-nota {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  background: none;
+  border: 1.5px solid var(--border);
+  border-radius: 20px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text-2);
+  cursor: pointer;
+  font-family: inherit;
+  padding: 0.25rem 0.65rem;
+  transition: border-color 0.15s, color 0.15s;
+}
+.btn-add-nota:hover { border-color: var(--cursando-mid); color: var(--cursando-dark); }
+
+.nota-row {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+}
+
+.nota-label-input {
+  width: 105px;
+  flex-shrink: 0;
+  padding: 0.4rem 0.55rem;
+  border: 1.5px solid var(--border);
+  border-radius: 7px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text);
+  background: var(--surface);
+  font-family: inherit;
+  transition: border-color 0.15s;
+}
+.nota-label-input:focus { outline: none; border-color: var(--cursando-mid); }
+
+.nota-valor-input {
+  width: 62px;
+  flex-shrink: 0;
+  padding: 0.4rem 0.4rem;
+  border: 1.5px solid var(--border);
+  border-radius: 7px;
+  font-size: 0.9rem;
+  text-align: center;
+  color: var(--text);
+  background: var(--surface);
+  font-family: inherit;
+  transition: border-color 0.15s;
+}
+.nota-valor-input:focus { outline: none; border-color: var(--cursando-mid); }
+
+.tipo-pills { display: flex; gap: 0.3rem; flex-wrap: wrap; }
+
+.tipo-pill {
+  display: flex;
+  align-items: center;
+  padding: 0.28rem 0.6rem;
+  border-radius: 999px;
+  border: 1.5px solid var(--border);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-2);
+  cursor: pointer;
+  background: var(--surface);
+  transition: all 0.15s;
+  user-select: none;
+}
+.tipo-pill input { display: none; }
+.tipo-pill:hover { border-color: var(--cursando-mid); color: var(--cursando-dark); }
+.tipo-pill--active { background: var(--cursando-light); border-color: var(--cursando-mid); color: var(--cursando-dark); }
+
+.btn-remove-nota {
+  background: none;
+  border: none;
+  color: #ef4444;
+  cursor: pointer;
+  padding: 0.3rem;
+  display: flex;
+  align-items: center;
+  border-radius: 6px;
+  transition: background 0.15s;
+  margin-left: auto;
+}
+.btn-remove-nota:hover { background: #fee2e2; }
+
+/* ── Toggle "Suma al promedio" ── */
+.toggle-promedio {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.78rem;
+  color: var(--text-2);
+  cursor: pointer;
+  user-select: none;
+  white-space: nowrap;
+  flex: 1;
+  min-width: 120px;
+}
+.toggle-promedio input[type="checkbox"] {
+  width: 14px;
+  height: 14px;
+  accent-color: var(--cursando-mid);
+  cursor: pointer;
+}
+
+/* ── Sección condición de aprobación ── */
+.aprobacion-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  background: var(--bg);
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  padding: 0.75rem;
+}
+
+.modo-option {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--text);
+  cursor: pointer;
+  user-select: none;
+  flex-wrap: wrap;
+}
+.modo-option input[type="radio"] {
+  accent-color: var(--cursando-mid);
+  cursor: pointer;
+}
+
+.modo-select {
+  padding: 0.28rem 0.5rem;
+  border: 1.5px solid var(--border);
+  border-radius: 7px;
+  font-size: 0.82rem;
+  color: var(--text);
+  background: var(--surface);
+  font-family: inherit;
+  cursor: pointer;
+}
+.modo-select:focus { outline: none; border-color: var(--cursando-mid); }
+
+.modo-min {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.82rem;
+  color: var(--text-2);
+}
+.modo-min input {
+  width: 54px;
+  padding: 0.28rem 0.4rem;
+  border: 1.5px solid var(--border);
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-align: center;
+  color: var(--text);
+  background: var(--surface);
+  font-family: inherit;
+}
+.modo-min input:focus { outline: none; border-color: var(--cursando-mid); }
+
+/* Clases antiguas que ya no se usan (mantenidas para no romper builds) */
+.tipo-pills, .tipo-pill, .tipo-pill--active,
+.umbrales-row, .input-with-suffix { display: contents; }
+
